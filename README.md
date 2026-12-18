@@ -1,4 +1,7 @@
 ## Olá, eu sou o João Paulo!
-<p align="center">
-  <img src="./banner.jpg" width="100%" alt="Banner do perfil">
-</p>
+<div align="center">
+  <img src="./banner.png"
+       width="100%"
+       height="200"
+       style="object-fit: cover; object-position: center;">
+</div>
