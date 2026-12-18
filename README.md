@@ -14,7 +14,7 @@
 
 
 ## 🛠 Skills
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,java,figma,c,python,git,github,vscode)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,java,figma,c,python,git,github,vscode)]
 
 
 ## 🔗 Links
