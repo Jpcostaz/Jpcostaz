@@ -9,7 +9,7 @@
 ## 🚀 Quem sou eu?
 - 🎓 Bacharelando do 4º Período em CIência da Computação na Universidade Federal do Maranhão (UFMA).
 - 🎯 Interesse na Área de Desenvolvimento Web, Prototipação e Ciência de Dados.
-- 👥 Faço parte da Organização PETComp 
+- 👥 Faço parte da Organização PETComp e do Programa Trilhas 
 
 
 
